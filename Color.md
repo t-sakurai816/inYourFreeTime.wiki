@@ -8,4 +8,8 @@
 #8F9BFF
 
 # dark
-#0043CA 
+#0043CA
+
+# backgroud
+
+#EEEEEE
