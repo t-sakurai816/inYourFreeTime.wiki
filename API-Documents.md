@@ -79,7 +79,7 @@ DynamoDBに入っているデータから`id`を指定してデータを取り�
 #### sample
 
 ```
-curl https://URL-endpoint.com/{stg or prd}/item/item/c4fed460-ea20-11eb-be41-89b6a9d17ab7
+curl https://URL-endpoint.com/{stg or prd}/item/c4fed460-ea20-11eb-be41-89b6a9d17ab7
 {"userName":"テスト次郎","createdAt":"20210721124002","id":"c4fed460-ea20-11eb-be41-89b6a9d17ab7","gender":"man","title":"スイミング","age":"28","desc":"川で泳ぐのが好きです"}⏎
 ```
 
