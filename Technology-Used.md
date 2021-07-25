@@ -11,6 +11,12 @@
 | :---: | :---: | :---: | :---: | :---: |
 | <a href="https://expressjs.com" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40" /></a> | <a href="https://www.serverless.com/" target="_blank"><img src="https://user-images.githubusercontent.com/2752551/30405068-a7733b34-989e-11e7-8f66-7badaf1373ed.png" alt="express" width="40" height="40" /></a>  | <a href="https://aws.amazon.com/jp/lambda/" target="_blank"><img src="https://cdn.worldvectorlogo.com/logos/aws-lambda-1.svg" alt="lambda" width="40" height="40" /></a> | <a href="https://aws.amazon.com/jp/dynamodb/" target="_blank"><img src="https://cdn.worldvectorlogo.com/logos/aws-dynamodb.svg" alt="dynamodb" width="40" height="40" /></a> | <a href="https://aws.amazon.com/jp/api-gateway/" target="_blank"><img src="https://cdn.worldvectorlogo.com/logos/aws-api-gateway.svg" alt="api-gateway" width="40" height="40" /></a> |
 
+# CI/CD
+
+| tool |
+| :---: |
+| <a href="https://github.co.jp/features/actions" target="_blank"><img src="https://github.co.jp/assets/images/features/actions/actions-icon-actions.svg" alt="GitHubActions" height="40" /></a> |
+
 # mock-up
 
 | tool |
